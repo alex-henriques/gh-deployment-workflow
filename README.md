@@ -13,4 +13,4 @@ with GitHub Actions.
 
 ## Live site
 
-https://Yalex-henriques.github.io/gh-deployment-workflow/
+https://alex-henriques.github.io/gh-deployment-workflow/
